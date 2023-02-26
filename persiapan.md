@@ -1,0 +1,1 @@
+isinya notula persiapan
